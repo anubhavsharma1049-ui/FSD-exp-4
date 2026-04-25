@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Dashboard Component Snapshots matches snapshot when data is fully loaded 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="dashboard-loaded"
+    style="padding: 20px;"
+  >
+    <h2>
+      Dashboard
+    </h2>
+    <ul>
+      <li>
+        <strong>
+          Item One
+        </strong>
+        : Description one
+      </li>
+      <li>
+        <strong>
+          Item Two
+        </strong>
+        : Description two
+      </li>
+    </ul>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Dashboard Component Snapshots matches snapshot when empty state (no data passed) 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="dashboard-empty"
+  >
+    No data available to display in the dashboard.
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Dashboard Component Snapshots matches snapshot when in error state 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="dashboard-error"
+    style="color: red;"
+  >
+    Error loading data. Please try again later.
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Dashboard Component Snapshots matches snapshot when in loading state 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="dashboard-loading"
+  >
+    Loading Dashboard Data...
+  </div>
+</DocumentFragment>
+`;
